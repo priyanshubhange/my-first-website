@@ -1,0 +1,96 @@
+/* --- Global Reset & Page Setup --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* Soft background color */
+  background-color: #f0f2f5; 
+  /* Flexbox settings to perfectly center the card vertically and horizontally */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* --- Card Layout --- */
+.counter-card {
+  background-image: linear-gradient(135deg, #ffffff 0%, #ffffff 100%); /* Baseline white gradient */
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  width: 100%;
+  max-width: 350px;
+  transition: all 0.4s ease; /* This handles the smooth fade smoothly */
+}
+
+h1 {
+  font-size: 24px;
+  color: #333333;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 64px;
+  color: #007bff; /* Vibrant primary color for the count */
+  margin-bottom: 25px;
+}
+
+/* --- Button Grouping and Styling --- */
+.button-group {
+  display: flex;
+  gap: 15px; /* Spaces out the buttons evenly */
+  justify-content: center;
+}
+
+.btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  /* Smooth transition effect when hovering over buttons */
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-decrease {
+  background-color: #dc3545; /* Soft red */
+  color: white;
+}
+
+.btn-decrease:hover {
+  background-color: #bd2130;
+}
+
+.btn-increase {
+  background-color: #28a745; /* Soft green */
+  color: white;
+}
+
+.btn-increase:hover {
+  background-color: #218838;
+}
+
+/* Tiny feedback effect when the user clicks down on a button */
+.btn:active {
+  transform: scale(0.97);
+}
+/* Color utility classes for JavaScript to toggle */
+.text-positive {
+  color: #ffffff !important; /* Turns the counter number white on the green background */
+}
+
+.text-negative {
+  color: #dc3545 !important; /* Red */
+}
+/* Gradient background utility class for a positive count */
+/* --- Update this at the very bottom of your style.css --- */
+.bg-positive {
+  /* Matches your exact bright green to forest green gradient image */
+  background-image: linear-gradient(to right, #8cd035 0%, #29b821 100%) !important;
+}
