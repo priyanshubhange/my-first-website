@@ -1,24 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Digital Counter App</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Tailwind Card</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
+<body class="flex min-h-screen items-center justify-center bg-gray-100 transition-colors duration-300 dark:bg-gray-900">
 
-  <div class="counter-card">
-    <h1>Digital Counter</h1>
+  <div class="flex items-center gap-4 max-w-sm p-6 rounded-2xl shadow-md border transition-all duration-300 hover:scale-105 hover:shadow-xl 
+              bg-white border-gray-200 hover:border-indigo-500
+              dark:bg-gray-800 dark:border-gray-700 dark:hover:border-indigo-400">
+              
+    <img class="w-16 h-16 rounded-full object-cover border-2 border-gray-100 dark:border-gray-600" 
+         src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80" 
+         alt="Profile Image" />
     
-    <h2 id="counter-display">0</h2>
-    
-    <div class="button-group">
-      <button id="decrease-btn" class="btn btn-decrease">Decrease</button>
-      <button id="increase-btn" class="btn btn-increase">Increase</button>
+    <div>
+      <h3 class="text-lg font-semibold text-gray-900 dark:text-white">Priyanshu Bhange</h3>
+      <p class="text-sm font-medium text-indigo-600 dark:text-indigo-400 transition-colors duration-200 hover:text-indigo-800 dark:hover:text-indigo-300 cursor-pointer">
+        Developer
+      </p>
+      <p class="text-gray-600 dark:text-gray-300 mt-1 text-sm">
+        Building interactive logic simulations and modern web experiences.
+      </p>
     </div>
   </div>
 
-  <script src="script.js"></script>
 </body>
 </html>
