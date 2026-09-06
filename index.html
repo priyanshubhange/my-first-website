@@ -3,29 +3,798 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Tailwind Card</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+
+    <meta
+        name="description"
+        content="Personal portfolio of Priyanshu, a Computer Engineering student and aspiring Data Analyst."
+    >
+
+    <title>Priyanshu | Computer Engineering Student</title>
+
+    <!-- Elegant serif typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
 </head>
-<body class="flex min-h-screen items-center justify-center bg-gray-100 transition-colors duration-300 dark:bg-gray-900">
 
-  <div class="flex items-center gap-4 max-w-sm p-6 rounded-2xl shadow-md border transition-all duration-300 hover:scale-105 hover:shadow-xl 
-              bg-white border-gray-200 hover:border-indigo-500
-              dark:bg-gray-800 dark:border-gray-700 dark:hover:border-indigo-400">
-              
-    <img class="w-16 h-16 rounded-full object-cover border-2 border-gray-100 dark:border-gray-600" 
-         src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80" 
-         alt="Profile Image" />
-    
-    <div>
-      <h3 class="text-lg font-semibold text-gray-900 dark:text-white">Priyanshu Bhange</h3>
-      <p class="text-sm font-medium text-indigo-600 dark:text-indigo-400 transition-colors duration-200 hover:text-indigo-800 dark:hover:text-indigo-300 cursor-pointer">
-        Developer
-      </p>
-      <p class="text-gray-600 dark:text-gray-300 mt-1 text-sm">
-        Building interactive logic simulations and modern web experiences.
-      </p>
+<body>
+
+    <!-- Background decoration -->
+    <div class="background">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="orb orb-three"></div>
+        <div class="grid-overlay"></div>
     </div>
-  </div>
 
+    <!-- ==================== NAVIGATION ==================== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+
+            <a href="#home" class="logo" aria-label="Priyanshu home">
+                Priyanshu<span></span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navMenu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#goals" class="nav-link">Goals</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- ==================== HERO ==================== -->
+        <section class="hero section" id="home">
+            <div class="container hero-container">
+
+                <div class="hero-content reveal">
+                    <p class="eyebrow">
+                        <span class="eyebrow-line"></span>
+                        Welcome to my portfolio
+                    </p>
+
+                    <h1>
+                        Hi, I'm <span class="gradient-text">Priyanshu</span>
+                    </h1>
+
+                    <h2>
+                        <span id="typingText">Computer Engineering Student</span>
+                        <span class="cursor">|</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        Passionate about programming, technology, and data,
+                        with a strong interest in building solutions and
+                        turning information into meaningful insights.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#about" class="btn btn-primary">
+                            Explore My Portfolio
+                            <i class="fa-solid fa-arrow-down"></i>
+                        </a>
+
+                        <a href="#contact" class="btn btn-secondary">
+                            Contact Me
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-meta">
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Pune, Maharashtra
+                        </span>
+                        <span>
+                            <i class="fa-solid fa-code"></i>
+                            BTech Computer Engineering
+                        </span>
+                    </div>
+                </div>
+
+
+                <!-- Hero profile card -->
+                <div class="hero-visual reveal reveal-delay">
+
+                    <div class="floating-card floating-card-one">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Data &amp; Technology</span>
+                    </div>
+
+                    <div class="profile-card glass-card">
+
+                        <div class="profile-glow"></div>
+
+                        <div class="profile-avatar">
+                            <span>P</span>
+                        </div>
+
+                        <div class="profile-content">
+                            <p class="profile-label">STUDENT PROFILE</p>
+
+                            <h3>Priyanshu</h3>
+
+                            <div class="profile-details">
+                                <div>
+                                    <i class="fa-solid fa-user"></i>
+                                    <span>20 Years Old</span>
+                                </div>
+
+                                <div>
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                    <span>BTech Computer Engineering</span>
+                                </div>
+
+                                <div>
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <span>Pune, Maharashtra</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="profile-status">
+                            <span class="status-dot"></span>
+                            <span>Currently Learning &amp; Growing</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-card-two">
+                        <i class="fa-solid fa-terminal"></i>
+                        <span>Java · Python · C · C++</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+                <span>Scroll to explore</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </section>
+
+
+        <!-- ==================== ABOUT ==================== -->
+        <section class="section" id="about">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">01 / ABOUT</p>
+                    <h2>About <span class="gradient-text">Me</span></h2>
+                    <p>
+                        A curious learner exploring the intersection of
+                        software, technology, and data.
+                    </p>
+                </div>
+
+                <div class="about-layout">
+
+                    <div class="glass-card about-main reveal">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-user-astronaut"></i>
+                        </div>
+
+                        <h3>Driven by curiosity.</h3>
+
+                        <p>
+                            I am Priyanshu, a 20-year-old Computer Engineering
+                            student currently pursuing my BTech at PES Modern
+                            College. I have a strong interest in programming,
+                            technology, and data analysis.
+                        </p>
+
+                        <p>
+                            I enjoy learning new technologies, improving my
+                            technical skills, and exploring ways to use data
+                            and software to solve real-world problems.
+                        </p>
+
+                        <div class="about-highlight">
+                            <i class="fa-solid fa-quote-left"></i>
+                            <span>
+                                Learn continuously. Build thoughtfully.
+                                Grow intentionally.
+                            </span>
+                        </div>
+                    </div>
+
+
+                    <div class="info-grid reveal reveal-delay">
+
+                        <article class="glass-card info-card">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-cake-candles"></i>
+                            </div>
+                            <div>
+                                <span>Age</span>
+                                <strong>20</strong>
+                            </div>
+                        </article>
+
+                        <article class="glass-card info-card">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <span>Location</span>
+                                <strong>Pune</strong>
+                            </div>
+                        </article>
+
+                        <article class="glass-card info-card">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div>
+                                <span>Degree</span>
+                                <strong>BTech Computer Engineering</strong>
+                            </div>
+                        </article>
+
+                        <article class="glass-card info-card">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-building-columns"></i>
+                            </div>
+                            <div>
+                                <span>College</span>
+                                <strong>PES Modern College</strong>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ==================== EDUCATION ==================== -->
+        <section class="section" id="education">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">02 / EDUCATION</p>
+                    <h2>My Academic <span class="gradient-text">Journey</span></h2>
+                    <p>
+                        Building a strong foundation and continuing to expand
+                        my technical knowledge.
+                    </p>
+                </div>
+
+                <div class="timeline">
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-marker">
+                            <i class="fa-solid fa-school"></i>
+                        </div>
+
+                        <article class="glass-card timeline-card">
+                            <div class="timeline-year">School Education</div>
+
+                            <h3>Yashoda Public High School</h3>
+
+                            <p>
+                                Completed school education while developing
+                                curiosity for technology, problem solving,
+                                and further learning.
+                            </p>
+
+                            <span class="timeline-tag">
+                                <i class="fa-solid fa-book-open"></i>
+                                Foundation
+                            </span>
+                        </article>
+                    </div>
+
+
+                    <div class="timeline-item reveal reveal-delay">
+                        <div class="timeline-marker">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+
+                        <article class="glass-card timeline-card">
+                            <div class="timeline-year">Current Education</div>
+
+                            <h3>PES Modern College</h3>
+
+                            <p>
+                                Pursuing a BTech in Computer Engineering,
+                                developing programming, problem-solving,
+                                and technology skills.
+                            </p>
+
+                            <span class="timeline-tag current">
+                                <span class="status-dot"></span>
+                                Currently Studying
+                            </span>
+                        </article>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ==================== SKILLS ==================== -->
+        <section class="section" id="skills">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">03 / SKILLS</p>
+                    <h2>Technical <span class="gradient-text">Skills</span></h2>
+                    <p>
+                        Programming languages I'm learning and using as I
+                        continue developing my technical foundation.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="glass-card skill-card reveal">
+                        <div class="skill-top">
+                            <div class="skill-icon java">
+                                <i class="fa-brands fa-java"></i>
+                            </div>
+
+                            <span class="skill-level comfortable">
+                                Comfortable
+                            </span>
+                        </div>
+
+                        <h3>Java</h3>
+
+                        <p>
+                            Object-oriented programming and application
+                            development.
+                        </p>
+
+                        <div class="skill-progress">
+                            <span style="width: 76%"></span>
+                        </div>
+                    </article>
+
+
+                    <article class="glass-card skill-card reveal reveal-delay">
+                        <div class="skill-top">
+                            <div class="skill-icon python">
+                                <i class="fa-brands fa-python"></i>
+                            </div>
+
+                            <span class="skill-level comfortable">
+                                Comfortable
+                            </span>
+                        </div>
+
+                        <h3>Python</h3>
+
+                        <p>
+                            Programming, automation, data analysis, and
+                            problem solving.
+                        </p>
+
+                        <div class="skill-progress">
+                            <span style="width: 78%"></span>
+                        </div>
+                    </article>
+
+
+                    <article class="glass-card skill-card reveal">
+                        <div class="skill-top">
+                            <div class="skill-icon c-language">
+                                <span>C</span>
+                            </div>
+
+                            <span class="skill-level familiar">
+                                Familiar
+                            </span>
+                        </div>
+
+                        <h3>C</h3>
+
+                        <p>
+                            Fundamentals of programming, memory management,
+                            and problem solving.
+                        </p>
+
+                        <div class="skill-progress">
+                            <span style="width: 65%"></span>
+                        </div>
+                    </article>
+
+
+                    <article class="glass-card skill-card reveal reveal-delay">
+                        <div class="skill-top">
+                            <div class="skill-icon cpp">
+                                <span>C++</span>
+                            </div>
+
+                            <span class="skill-level familiar">
+                                Familiar
+                            </span>
+                        </div>
+
+                        <h3>C++</h3>
+
+                        <p>
+                            Object-oriented programming and algorithmic
+                            problem solving.
+                        </p>
+
+                        <div class="skill-progress">
+                            <span style="width: 68%"></span>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="skill-note reveal">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <p>
+                        Skill indicators represent my current learning stage,
+                        not professional proficiency percentages.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ==================== GOALS ==================== -->
+        <section class="section" id="goals">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">04 / FUTURE</p>
+                    <h2>My Future <span class="gradient-text">Goals</span></h2>
+                    <p>
+                        Focused on developing skills that create meaningful
+                        opportunities in data and technology.
+                    </p>
+                </div>
+
+                <div class="goal-feature glass-card reveal">
+
+                    <div class="goal-feature-icon">
+                        <i class="fa-solid fa-chart-pie"></i>
+                    </div>
+
+                    <div>
+                        <span class="goal-label">PRIMARY CAREER GOAL</span>
+                        <h3>Aspiring Data Analyst</h3>
+
+                        <p>
+                            My goal is to build a career in data analytics and
+                            technology. I want to strengthen my programming,
+                            analytical, database, visualization, and
+                            problem-solving skills and eventually work on
+                            real-world data-driven projects.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="goals-grid">
+
+                    <article class="glass-card goal-card reveal">
+                        <span class="goal-number">01</span>
+
+                        <div class="goal-icon">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+
+                        <h3>Data Analytics</h3>
+
+                        <p>
+                            Learn to analyze and interpret meaningful patterns
+                            in data.
+                        </p>
+                    </article>
+
+
+                    <article class="glass-card goal-card reveal reveal-delay">
+                        <span class="goal-number">02</span>
+
+                        <div class="goal-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+
+                        <h3>Technical Growth</h3>
+
+                        <p>
+                            Continuously improve programming and technology
+                            skills.
+                        </p>
+                    </article>
+
+
+                    <article class="glass-card goal-card reveal">
+                        <span class="goal-number">03</span>
+
+                        <div class="goal-icon">
+                            <i class="fa-solid fa-diagram-project"></i>
+                        </div>
+
+                        <h3>Real-World Projects</h3>
+
+                        <p>
+                            Build practical projects that solve meaningful
+                            problems.
+                        </p>
+                    </article>
+
+
+                    <article class="glass-card goal-card reveal reveal-delay">
+                        <span class="goal-number">04</span>
+
+                        <div class="goal-icon">
+                            <i class="fa-solid fa-rocket"></i>
+                        </div>
+
+                        <h3>Career Development</h3>
+
+                        <p>
+                            Develop professional skills and prepare for a
+                            successful career in technology.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ==================== LANGUAGES ==================== -->
+        <section class="section languages-section" id="languages">
+            <div class="container">
+
+                <div class="section-heading centered reveal">
+                    <p class="section-label">05 / LANGUAGES</p>
+                    <h2>Languages I <span class="gradient-text">Speak</span></h2>
+                </div>
+
+                <div class="languages-grid reveal">
+
+                    <div class="glass-card language-card">
+                        <span class="language-number">01</span>
+                        <i class="fa-solid fa-comments"></i>
+                        <h3>English</h3>
+                    </div>
+
+                    <div class="glass-card language-card">
+                        <span class="language-number">02</span>
+                        <i class="fa-solid fa-comments"></i>
+                        <h3>Marathi</h3>
+                    </div>
+
+                    <div class="glass-card language-card">
+                        <span class="language-number">03</span>
+                        <i class="fa-solid fa-comments"></i>
+                        <h3>Hindi</h3>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ==================== CONTACT ==================== -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">06 / CONTACT</p>
+                    <h2>Let's <span class="gradient-text">Connect</span></h2>
+                    <p>
+                        Have a question or simply want to connect?
+                        Feel free to reach out.
+                    </p>
+                </div>
+
+
+                <div class="contact-layout">
+
+                    <!-- Contact information -->
+                    <div class="contact-info">
+
+                        <div class="glass-card contact-item reveal">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+
+                            <div>
+                                <span>Phone</span>
+                                <a href="tel:9373089356">9373089356</a>
+                            </div>
+                        </div>
+
+
+                        <div class="glass-card contact-item reveal reveal-delay">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+
+                            <div>
+                                <span>Location</span>
+                                <strong>Kasba Peth, Pune, Maharashtra</strong>
+                            </div>
+                        </div>
+
+
+                        <div class="glass-card contact-item reveal">
+                            <div class="contact-icon">
+                                <i class="fa-regular fa-envelope"></i>
+                            </div>
+
+                            <div>
+                                <span>Email</span>
+                                <strong class="placeholder-email">
+                                    your-email@example.com
+                                </strong>
+                                <small>
+                                    Placeholder — replace with your real email.
+                                </small>
+                            </div>
+                        </div>
+
+
+                        <div class="contact-address glass-card reveal reveal-delay">
+                            <span class="address-label">ADDRESS</span>
+                            <p>
+                                Flat No. 101,<br>
+                                Gopal Parvati Heights,<br>
+                                Kasba Peth, Pune
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Contact form -->
+                    <div class="glass-card contact-form-card reveal">
+
+                        <div class="form-header">
+                            <span>START A CONVERSATION</span>
+                            <h3>Send a message.</h3>
+                        </div>
+
+                        <form id="contactForm" novalidate>
+
+                            <div class="form-group">
+                                <label for="name">Name</label>
+
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder="Your name"
+                                    autocomplete="name"
+                                    required
+                                >
+
+                                <small class="error-message" id="nameError"></small>
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="email">Email</label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="your@email.com"
+                                    autocomplete="email"
+                                    required
+                                >
+
+                                <small class="error-message" id="emailError"></small>
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    rows="5"
+                                    placeholder="Write your message..."
+                                    required
+                                ></textarea>
+
+                                <small class="error-message" id="messageError"></small>
+                            </div>
+
+
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                Send Message
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </button>
+
+                            <div
+                                class="form-status"
+                                id="formStatus"
+                                role="status"
+                                aria-live="polite"
+                            ></div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container footer-container">
+
+            <a href="#home" class="logo">
+                Priyanshu<span></span>
+            </a>
+
+            <p>
+                © 2026 Priyanshu. All Rights Reserved.
+            </p>
+
+            <div class="footer-right">
+
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+
+                <a href="#home" class="back-top" aria-label="Back to top">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </a>
+
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
 </body>
 </html>
